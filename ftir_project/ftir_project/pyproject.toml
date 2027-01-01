@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=80", "wheel>=0.45"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ftir-scanner-calibration"
+version = "1.0.0"
+description = "Reproducible FTIR scanner calibration and blind inference"
+requires-python = ">=3.14,<3.15"
+dependencies = [
+  "numpy==2.6.0",
+  "pandas==3.0.0",
+  "scipy==1.17.0",
+  "scikit-learn==1.8.0",
+  "openpyxl==3.1.5",
+  "joblib==1.5.1",
+  "plotly==6.1.2"
+]
+
+[project.scripts]
+ftir-run = "ftir_project.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

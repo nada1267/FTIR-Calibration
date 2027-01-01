@@ -1,0 +1,14 @@
+README.md
+pyproject.toml
+src/ftir_project/__init__.py
+src/ftir_project/cli.py
+src/ftir_project/inference.py
+src/ftir_project/pipeline.py
+src/ftir_project/report.py
+src/ftir_scanner_calibration.egg-info/PKG-INFO
+src/ftir_scanner_calibration.egg-info/SOURCES.txt
+src/ftir_scanner_calibration.egg-info/dependency_links.txt
+src/ftir_scanner_calibration.egg-info/entry_points.txt
+src/ftir_scanner_calibration.egg-info/requires.txt
+src/ftir_scanner_calibration.egg-info/top_level.txt
+tests/test_pipeline.py

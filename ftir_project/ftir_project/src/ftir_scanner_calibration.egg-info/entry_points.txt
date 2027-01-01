@@ -1,0 +1,2 @@
+[console_scripts]
+ftir-run = ftir_project.cli:main
